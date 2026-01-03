@@ -1,0 +1,161 @@
+/* Add this at the top of your CSS file */
+@font-face {
+  font-family: 'Nexa Heavy';
+  src: url('https://fonts.cdnfonts.com/css/nexa') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Then modify your h1 styles */
+h1 {
+  font-family: 'Nexa Heavy', 'Segoe UI', sans-serif;
+  font-size: 3.5rem; /* 56px - adjust as needed */
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  font-size: 90px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+#generateBTN {
+  font-weight: bold;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #ffe84c, #ffa063);
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+  color: #000000;
+  min-height: 100vh; /* Ensures gradient covers full viewport height */
+  background-attachment: fixed; /* Prevents gradient repetition */
+  background-repeat: no-repeat;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: #556dff;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #3f52cc;
+}
+
+.clear-btn {
+  font-weight: bold;
+}
+
+input[type="text"] {
+  border-radius: 999px;
+  padding: 14px 24px;
+  font-size: 20px;
+  width: 360px;
+  border: none;
+  outline: none;
+  color: #333;
+}
+
+.column,.column_long {
+  background-color: #efefef;
+  border-radius: 25px;
+  padding: 10px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.column{
+  width: 120px;
+}
+
+.column_long{
+  width: 200px;
+}
+
+.column-table {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+    .header-pill-auto {
+      width: auto;
+      min-width: 120px;
+      max-width: 220px;
+      padding: 0 10px;
+    }
+
+.cell{
+  padding: 15px 10px;
+  font-size: 18px;
+  color: #000;
+  width: 100%;
+  text-align: center;
+}
+
+.header {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+
+.header-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* match column-table gap */
+  margin-bottom: 20px;
+}
+
+.header-pill,.header-pill-long {
+  background-color: #efefef;
+  border-radius: 25px;  /* match column border-radius */
+  padding: 10px 0;
+  
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.header-pill{
+  width: 120px;         /* match .column width */
+}
+.header-pill-long{
+  width: 200px;
+}
+
+
+.table-container {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  padding: 20px;
+  margin: 20px auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: inline-block;
+}

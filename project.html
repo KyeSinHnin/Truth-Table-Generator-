@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Truth Table Generator</title>
+    <link rel="stylesheet" href="project.css">
+    
+  </head>
+
+
+  <body>
+    <h1>Truth Table Generator</h1>
+
+    <div class="controls">
+      <button onclick="addSymbol('¬')">¬</button>
+      <button onclick="addSymbol('∧')">∧</button>
+      <button onclick="addSymbol('∨')">∨</button>
+      <button onclick="addSymbol('⊕')">⊕</button>
+      <button onclick="addSymbol('→')">→</button>
+      <button onclick="addSymbol('↔')">↔</button>
+      <input type="text" id="expression" placeholder="Enter expression (e.g. P ∨ Q)">
+      <button id="generateBTN">GENERATE</button>
+      <button onclick="clearInput()" class="clear-btn">CLEAR</button>
+    </div>
+  
+    <div class="table-container">
+      <div id="headerRow" class="header-row"></div>
+      <div id="tableArea" class="column-table"></div>
+    </div>
+  </body>
+  <script src="project.js"></script>
+
+</html>
